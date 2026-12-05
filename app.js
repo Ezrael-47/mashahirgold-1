@@ -20,13 +20,13 @@ const products = [
   { name: "زنجیر مدل ۴", category: "زنجیر", image: "images/products/chain-04.jpg" },
 
   // عکس محصول انگشتر ۱
-  { name: "انگشتر مدل ۱", category: "انگشتر", image: "images/products/RING (1).jpg" },
+  { name: "انگشتر مدل ۱", category: "انگشتر", image: "image/products/RING (1).jpg" },
   // عکس محصول انگشتر ۲
-  { name: "انگشتر مدل ۲", category: "انگشتر", image: "images/products/RING (2).jpg" },
+  { name: "انگشتر مدل ۲", category: "انگشتر", image: "image/products/RING (2).jpg" },
   // عکس محصول انگشتر ۳
-  { name: "انگشتر مدل ۳", category: "انگشتر", image: "images/products/RING (3).jpg" },
+  { name: "انگشتر مدل ۳", category: "انگشتر", image: "image/products/RING (3).jpg" },
   // عکس محصول انگشتر ۴
-  { name: "انگشتر مدل ۴", category: "انگشتر", image: "images/products/RING (4).jpg" },
+  { name: "انگشتر مدل ۴", category: "انگشتر", image: "image/products/RING (4).jpg" },
 
   // عکس محصول گوشواره ۱
   { name: "گوشواره مدل ۱", category: "گوشواره", image: "images/products/earring-01.jpg" },
